@@ -1,3 +1,5 @@
+
+
 [![CI][CI-BADGE]][CI-URL]
 [![Build and Push Prediction Service to Docker Hub][DOCKER-HUB-BADGE]][DOCKER-HUB-URL]
 
@@ -52,7 +54,7 @@ cd crypto-real-time-inference
 bash setup.sh
 ```
 
-This will install Poetry 1.5.1 and Python3.10 into your environment.
+This will install Poetry 1.5.1, Python3.10, and Docker into your environment.
 
 ### Dependency Installation
 
